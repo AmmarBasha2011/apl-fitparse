@@ -3,7 +3,7 @@
  "package": "fitparse",
  "version": "1.0.0",
  "title": "مكتبة fitparse للغة APL",
- "description": "مكتبة fitparse للغة APL. كلمات عربية للغة APL تلف حزمة fitparse.",
+ "description": "قراءة ملفات Garmin وANT بأسماء عربية: تحليل السجلات وإغلاق الملف.",
  "entry": "fitparse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
